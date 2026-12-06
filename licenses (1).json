@@ -7,6 +7,13 @@
       "expires_at": "lifetime",
       "device_id": "",
       "note": "Admin Test Key"
+    },
+    "SOYAIB-DLZR-7LG2": {
+      "active": true,
+      "expires_at": "2026-12-13",
+      "device_id": "",
+      "note": "QuickGen",
+      "created_at": "2026-12-06"
     }
   },
   "latest_version_code": 1,
