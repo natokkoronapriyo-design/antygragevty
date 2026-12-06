@@ -35,6 +35,13 @@
       "device_id": "",
       "note": "QuickGen",
       "created_at": "2026-12-06 22:07:32"
+    },
+    "SOYAIB-G656-3K95": {
+      "active": true,
+      "expires_at": "2026-12-06 23:11:32",
+      "device_id": "",
+      "note": "Hasan",
+      "created_at": "2026-12-06 22:41:32"
     }
   },
   "latest_version_code": 1,
