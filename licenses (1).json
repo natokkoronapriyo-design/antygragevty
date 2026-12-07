@@ -91,6 +91,13 @@
       "device_id": "",
       "note": "Exhasan",
       "created_at": "2026-12-07 10:21:17"
+    },
+    "SOYAIB-4C3Q-20P0": {
+      "active": true,
+      "expires_at": "2026-12-07 10:52:41",
+      "device_id": "",
+      "note": "ExHasan",
+      "created_at": "2026-12-07 10:22:42"
     }
   },
   "latest_version_code": 1,
