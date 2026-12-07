@@ -133,6 +133,13 @@
       "device_id": "A5E0D461735E8C18",
       "note": "Zakariya",
       "created_at": "2026-12-07 11:42:01"
+    },
+    "SOYAIB-Z3GQ-Z4UJ": {
+      "active": true,
+      "expires_at": "2026-12-07 15:46:22",
+      "device_id": "",
+      "note": "ExHasan",
+      "created_at": "2026-12-07 15:26:23"
     }
   },
   "latest_version_code": 1,
