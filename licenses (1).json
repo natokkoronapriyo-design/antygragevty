@@ -74,5 +74,7 @@
   },
   "latest_version_code": 1,
   "update_url": "",
-  "update_notes": "Bug fixes and security improvements"
+  "update_notes": "Bug fixes and security improvements",
+  "broadcast_message": "\u09a4\u09be\u09dc\u09be\u09a4\u09be\u09dc\u09bf \u09b9\u09cb\u09df\u09be\u099f\u09b8\u09cd\u09af\u09be\u09aa \u09a1\u09be\u0989\u09a8\u09b2\u09cb\u09a1 \u0995\u09b0\u09c1\u09a8 \ud83d\ude1c\u2705",
+  "broadcast_time": "2026-12-07 08:28:30"
 }
