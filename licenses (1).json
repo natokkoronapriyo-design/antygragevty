@@ -1,5 +1,5 @@
 {
-  "app_enabled": false,
+  "app_enabled": true,
   "maintenance_message": "App is under maintenance. Contact Soyaib Hasan.",
   "keys": {
     "SOYAIB-DEMO-0001": {
