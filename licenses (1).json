@@ -126,6 +126,13 @@
       "device_id": "FF331D1E9428C4A9",
       "note": "Kaium",
       "created_at": "2026-12-07 11:35:37"
+    },
+    "SOYAIB-DC9M-N87V": {
+      "active": true,
+      "expires_at": "2026-12-07 13:41:59",
+      "device_id": "",
+      "note": "Zakariya",
+      "created_at": "2026-12-07 11:42:01"
     }
   },
   "latest_version_code": 1,
