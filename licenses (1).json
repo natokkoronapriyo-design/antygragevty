@@ -119,6 +119,13 @@
       "device_id": "A4B3BB518EB8F78C",
       "note": "Tushar",
       "created_at": "2026-12-07 11:18:07"
+    },
+    "SOYAIB-ZTYM-D44G": {
+      "active": true,
+      "expires_at": "2026-12-07 14:35:35",
+      "device_id": "",
+      "note": "Kaium",
+      "created_at": "2026-12-07 11:35:37"
     }
   },
   "latest_version_code": 1,
