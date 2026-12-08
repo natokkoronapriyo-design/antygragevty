@@ -175,6 +175,13 @@
       "device_id": "FF331D1E9428C4A9",
       "note": "Kaimum",
       "created_at": "2026-12-07 20:55:46"
+    },
+    "SOYAIB-A8X7-OR2A": {
+      "active": true,
+      "expires_at": "2026-12-09 09:18:39",
+      "device_id": "",
+      "note": "Kaium",
+      "created_at": "2026-12-08 09:18:40"
     }
   },
   "latest_version_code": 1,
