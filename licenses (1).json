@@ -182,6 +182,13 @@
       "device_id": "FF331D1E9428C4A9",
       "note": "Kaium",
       "created_at": "2026-12-08 09:18:40"
+    },
+    "SOYAIB-MP0U-4ZDJ": {
+      "active": true,
+      "expires_at": "2026-12-09 12:28:35",
+      "device_id": "",
+      "note": "Tushar",
+      "created_at": "2026-12-08 12:28:36"
     }
   },
   "latest_version_code": 1,
