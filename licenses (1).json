@@ -203,6 +203,13 @@
       "device_id": "FF331D1E9428C4A9",
       "note": "QuickGen",
       "created_at": "2026-12-12 10:14:59"
+    },
+    "SOYAIB-IOVE-W7DK": {
+      "active": true,
+      "expires_at": "2026-12-19 14:15:00",
+      "device_id": "",
+      "note": "QuickGen",
+      "created_at": "2026-12-12 14:15:01"
     }
   },
   "latest_version_code": 2,
